@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utilities</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+    <body>
+        
+        <div class="container">
+
+            <!-- BACKGORUNDS -->
+            <div class="col-12 mb-3 bg-primary"></div>
+            <div class="col-12 mb-3 bg-danger">
+                <p>Algum conteúdo</p>
+            </div>
+            <div class="col-12 mb-3 bg-info"></div>
+
+            <div class="col-12 mb-3 bg-primary bg-gradient"></div>
+            <div class="col-12 mb-3 bg-success bg-gradient">
+                <p>Algum conteúdo</p>
+            </div>
+            <div class="col-12 mb-3 bg-dark bg-gradient"></div>
+
+
+            <!-- BORDAS -->
+            <div class="col-12 mb-2 border-top border-4 bg-warning"></div>
+            
+            <div class="col-12 mb-2 border border-danger border-2 bg-warning"></div>
+
+
+            <div
+                class="col-12 mb-2 border border-success border-3 border-top-0 bg-warning"
+            ></div> <!-- nao quer borda no top -->
+
+            <div
+                class="col-12 mb-2 border border-info border-2 rounded-pill bg-warning"
+            ></div> <!-- contorno de raio nas bordas -->
+
+
+             <!-- CORES -->
+            <h1 class="text-primary">Testando</h1>
+            <h1 class="text-danger">Testando</h1>
+            <h1 class="text-primary bg-info">Testando com bg</h1>
+            <h2 class="text-danger bg-dark">E agora, como fica?</h2>
+            <h2 class="text-danger bg-light border border-4 border-info">Testando</h2>
+
+
+            <!-- DISPLAY -->
+            <div class="d-none">Está oculto</div>
+            <span class="d-block bg-primary">Mudar para bloco</span>
+            <div class="d-inline bg-success">Inline</div>
+            <div class="d-inline bg-success">Inline</div>
+            <div class="d-inline bg-success">Inline</div>
+            <div class="bg-success">block</div>
+
+
+            <!-- FLEX -->
+             <!--pode ser bom para querer colocar icones na tela de forma separada-->
+            <div class="d-flex justify-content-between mb-4">
+                <div class="bg-primary">2</div>
+                <div class="bg-primary">3</div>
+                <div class="bg-primary">1</div>
+            </div>
+                <!-- justify-content-center/start/end/center/around/evenly/between -->
+
+            <!-- agora em coluna-->
+            <div class="d-flex flex-column mb-4">
+                <div class="bg-primary">1</div>
+                <div class="bg-primary">2</div>
+                <div class="bg-primary">3</div>
+            </div> 
+                <!--felx-row/flex-column-reverse/flex-row-reverse/Grid entre outras formas -->
+
+            
+            <!-- INTERAÇÕES -->
+             <!-- professor que gosta de usar na hora da prova -->
+               <!-- bom para colocar links de acesso -->
+            <p class="user-select-all">Selecionar tudo!</p>
+            <p class="user-select-none">Não pode selecionar!</p>
+            <p>
+                Você não pode clicar
+                <a href="https://www.youtube.com/" class="pe-none">neste link</a>
+            </p>
+            <p>
+                Você não pode clicar
+                <a href="https://www.youtube.com/" class="pe-all">neste link</a>
+            </p>
+
+
+            <!-- SOMBRAS -->
+             <!-- as 4 classes de sombra-->
+            <div class="mb-4 shadow-sm">sombra pequena</div>
+            <div class="mb-4 shadow">sombra pequena</div>
+            <div class="mb-4 shadow-lg">sombra pequena</div>
+            <div class="mb-4 shadow-none">sombra pequena</div>
+            
+
+            <!-- LARGURA E ALTURA -->
+             <!-- largura -->
+            <div class="w-25 bg-primary">a</div>
+            <div class="w-50 bg-info">b</div>
+            <div class="w-75 bg-primary">c</div>
+            <div class="w-100 bg-info">d</div>
+            <div class="w-auto bg-success">e</div>
+
+            <!-- altura -->
+              <!-- precisa ser definido a altura antes -->
+            <div class="container altura mt-4 mb-4">
+                <div class="row h-100">
+                <div class="col-3 h-25 bg-primary">a</div>
+                <div class="col-3 h-50 bg-info">b</div>
+                <div class="col-3 h-75 bg-primary">c</div>
+                <div class="col-3 h-100 bg-info">d</div>
+                <div class="col-3 h-auto bg-success text-white p-2">e</div>
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <!-- ESPAÇAMENTO -->
+            <div class="p-0 m-0 box">0</div>
+            <div class="p-2 m-2 box">2</div>
+            <div class="p-4 m-4 box">4</div>
+
+            <div class="pt-5 mt-5 box">top 5</div>
+            <div class="pl-2 pb-4 ml-2 mb-4 box">left 2 bottom 4</div>
+            
+            <!-- Direções diferentes (t = top, b = bottom, s = start, e = end)-->
+            <div class="ps-3 pe-5 box">padding start 3, end 5</div>
+            <div class="mt-1 mb-3 box">margin top 1, bottom 3</div>
+            <div class="pt-0 pb-2 box">padding top 0, bottom 2</div>
+            <div class="ms-4 me-1 box">margin start 4, end 1</div>
+        
+            <!--Padding e Margin em todos os lados ao mesmo tempo-->
+            <div class="p-1 m-1 box">Todos os lados = 1</div>
+            <div class="p-5 m-5 box">Todos os lados = 5</div>
+
+            <!--Apenas horizontal (x) ou vertical (y)-->
+            <div class="px-4 mx-4 box">padding e margin horizontal 4</div>
+            <div class="py-2 my-2 box">padding e margin vertical 2</div>
+
+            <!--Valores negativos (somente margin)-->
+            <div class="m-n1 box">margin negativa</div>
+            <div class="mt-n3 box">margin-top negativa</div>
+
+            <br>
+            <br>
+
+            <!-- TEXTO -->
+             <!--Texto alinhado (text-*)-->
+            <p class="text-start">Alinhado à esquerda</p>
+            <p class="text-center">Alinhado ao centro</p>
+            <p class="text-end">Alinhado à direita</p>
+
+            <!-- Controle de quebra de linha-->
+            <div class="text-wrap box-com-wrap">
+                O texto quebra normalmente dentro da caixa.
+            </div>
+            <div class="text-nowrap box-com-wrap">
+                O texto NÃO quebra e ultrapassa os limites da caixa.
+            </div>
+            <div class="text-nowrap text-truncate" style="width: 150px;">
+                Texto muito longo que será cortado…
+            </div>
+            <div class="text-nowrap box-com-wrap">
+                Texto passando da caixa por causa do wrapping
+            </div> <!-- o texto fluindo alem de caixa -->
+
+            <!-- Transformações de texto-->
+            <p class="text-uppercase">tudo em maiúsculas</p>
+            <p class="text-lowercase">TUDO EM minúsculas</p>
+            <p class="text-capitalize">todas as palavras com a primeira maiúscula</p>
+            
+            <!-- Tamanho da fonte (fs-*)-->
+            <p class="fs-1">fs-1 (maior)</p>
+            <p class="fs-2">fs-2</p>
+            <p class="fs-3">fs-3</p>
+            <p class="fs-4">fs-4</p>
+            <p class="fs-5">fs-5</p>
+            <p class="fs-6">fs-6 (menor)</p>
+
+            <!--Peso da fonte (fw-*)-->
+            <p class="fw-bold">Negrito</p>
+            <p class="fw-semibold">Semibold</p>
+            <p class="fw-normal">Normal</p>
+            <p class="fw-light">Leve</p>
+            <p class="fw-lighter">Mais leve</p>
+
+            <!--Estilo da fonte (fst-*)-->
+            <p class="fst-italic">Itálico</p>
+            <p class="fst-normal">Estilo normal (sem itálico)</p>
+
+            <p class="fs-1">Aumentando a font-size</p>
+            <p class="fw-bold">Em negrito</p>
+            <p class="fst-italic">Em itálico</p>
+
+        </div>
+        
+    </body>
+</html>

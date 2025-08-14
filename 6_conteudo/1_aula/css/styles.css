@@ -1,0 +1,7 @@
+.mark {
+    color: rgb(0, 24, 24);
+}
+
+.mark, mark {
+    background-color: aqua;
+}

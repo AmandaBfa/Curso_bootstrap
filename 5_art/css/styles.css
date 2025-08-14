@@ -1,0 +1,190 @@
+/*------------------------
+    ESTILOS GERAIS 
+--------------------------*/
+/* todos os elementos vai ter essa cor, a cor principal do projeto */
+* {
+    color: #25282e;
+}
+
+/* as ancoras e os icones vao ter transição e sem nenhuma decoração na imagem (sem as tags das imagens) */
+a, i {
+    transition: .5s;
+    text-decoration: none;
+}
+
+/* cor secundaria */
+.secondary-color {
+    color: #555;
+}
+
+/* Centralizar as imagens */
+.center-image {
+    background-size: cover; /* imagem se adapta ao tamanho da div */
+    background-position: center; /* centraliza a imagem */
+}
+
+/* decorar os botoes */
+.btn {
+  text-decoration: none; /*  Remove qualquer decoração de texto, como sublinhado */
+  background-color: #25282e; /* Define a cor de fundo do elemento */
+  color: #FFF; /* Define a cor do texto dentro do elemento */
+  padding: 7px 18px; /* Adiciona espaçamento interno (padding) ao redor do conteúdo */
+  border-radius: 0; /* Define que os cantos do elemento serão retos (sem arredondamento) */
+}
+
+/* animação quando passar o mouse em cima do botão */
+/* btn é uma classe do bootstrap, tem que reescrever para não sobressair as caracterisitcas do proprio btn */
+.btn:hover {
+  background-color: #333;
+  color: #FFF;
+}
+
+
+/*------------------------
+        HEADER 
+--------------------------*/
+/*  */
+#header {
+    text-align: center; /* texto alinhado ao centro */
+    padding: 20px;
+    border-bottom: 1px solid #CCC; /* Adiciona uma borda inferior (embaixo) no elemento */
+}   
+
+/* paragrafo do header */
+#header p {
+    margin-bottom: 0; /* margem na parte de baixo, neste caso tira ela */
+}
+
+/*  */
+.logo-container { 
+    display: flex; /* logo do lado do h1 */
+    justify-content: center; /* centralizando o texto com a imagem */
+}
+
+/*  */
+#logo {
+    width: 40px; /* largura */
+    margin-right: 15px; 
+}
+
+/*------------------------
+        NAVBAR 
+--------------------------*/
+/* navigation bar, ou "barra de navegação, serve para navegar entre páginas ou seções. */
+#navbar {
+    padding: 10px; /* margem interna */
+    margin: 10px auto; 
+}
+
+/* barra de navegação dos links */
+#navbar a {
+    width: 80px;
+    color: #444;
+}
+
+/* barra de navegação dos link, quando o mouse passa em cima do link */
+#navbar a:hover {
+    color: #c1b696;
+}
+
+
+/*------------------------
+        MAIN IMAGE 
+--------------------------*/
+/* definindo o main-image */
+.main-image {
+    height: 400px; /* altura */
+    background-image: url('../img/g_1.jpg'); /* utilizando as imagens como a imagem de fundo */
+    margin-bottom: 30px; /* margem inferior */
+    position: relative; /*  */
+}
+
+/* agora editar os elementos que estão dentro dessa classe */
+.main-image-info {
+    background-color: #FFF; /* cor de fundo */
+    padding: 25px; /* margem interna */
+    position: absolute; /* posição, na qual não vai mudar */
+    left: 25px; /* encaixando a posição da imagem */
+    bottom: 25px; /* definir a distância do elemento até a parte inferior do contêiner pai */
+}
+
+/*------------------------
+        GALLERY 
+--------------------------*/
+/* colocar estilos diferentes em um elemento unico */
+#img-2 {
+    background-image: url('../img/g_2.jpg'); /* utilizando as imagens como a imagem de fundo */
+}
+
+#img-3 {
+    background-image: url('../img/g_3.jpg');
+}
+
+#img-4 {
+    background-image: url('../img/g_4.jpg');
+}
+
+#img-5 {
+    background-image: url('../img/g_5.jpg');
+}
+
+#img-6 {
+    background-image: url('../img/g_6.jpg');
+}
+
+/*  */
+/* estilizar varios elementos junts */
+#gallery-container h1 {
+    /* titulo da seção */
+    text-align: center;
+}
+
+/* estilizção em conjunto */
+#gallery-container h1,
+#gallery-container .col-md-6,
+#gallery-container .col-12 {
+    margin-bottom: 50px; /* dar um respiro entre as imagens */
+}
+
+/* imagens vão começar aparecer */
+.small-image-container {
+    height: 250px; /* altura */
+    margin-bottom: 20px; /* margem inferior */
+}
+
+/*  */
+/*------------------------
+        FOOTER 
+--------------------------*/
+/* definindo elementos do footer */
+footer {
+    border-top: 1px solid #CCC; /* borda do topo */
+    height: 250px; /* altura */
+    padding: 30px; /* espaçamento interno */
+}
+
+/* definir o tamanho do icones do footer */
+footer i {
+    font-size: 20px; /* tamanho da fonte */
+}
+
+/* container que tem os icones de rede social */
+#social-icons-container {
+    padding: 25px;  /* espaçamento interno */
+}
+
+/* divs dos container que tem os icones de rede social */
+#social-icons-container div {
+    text-align: center; /* alinhamento de texto */
+}
+
+/* paragrafo dos footer */
+footer p {
+    text-align: center;
+    margin: 20px; /* margem */
+}
+
+/* houver nos icones */
+a:hover i {
+    color: #c1b696; /* cor de quando passar o mouse em cima */
+}

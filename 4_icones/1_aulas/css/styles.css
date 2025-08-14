@@ -1,0 +1,25 @@
+.bi.bi-bell {
+    font-size: 240px; /* aumentou o tamanho do elemento */
+    color: green; /* adicionou uma cor a ele */
+    margin: 20px; /* adicionou uma margem */
+}
+
+.bi {
+    font-size: 60px;
+}
+
+.red {
+    color: red;
+    /* background-color: blue; <-- trem horroso */
+}
+
+.blue {
+    color: blue;
+}
+
+svg {
+    /* so da para alterar icones em svg assim: */
+    width: 50px;
+    height: 50px;
+    color: green;
+}

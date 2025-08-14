@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Layout Completo com Bootstrap</title>
+  <!--adicionando a extensão do bootstrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+                <style>
+                    .hero {
+                    background: linear-gradient(to right, #0d6efd, #6610f2);
+                    color: white;
+                    padding: 60px 20px;
+                    border-radius: 10px;
+                    margin-bottom: 40px;
+                    }
+                </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+   <!-- ela é responsavel pela responsividade de navegação dos cabeçalhos (tipo menu)-->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Minha Marca</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="container">
+    <div class="hero text-center">
+      <h1 class="display-4">Bem-vindo ao Meu Site!</h1>
+      <p class="lead">Explore os componentes do Bootstrap 5 em um layout completo e responsivo.</p>
+      <button class="btn btn-light btn-lg">Saiba Mais</button>
+    </div>
+
+    <!-- GRID DE CARDS -->
+    <div class="row mb-5">
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Imagem">
+          <div class="card-body">
+            <h5 class="card-title">Card 1 <span class="badge bg-primary">Novo</span></h5>
+            <p class="card-text">Este é um exemplo de card com badge e botão.</p>
+            <button class="btn btn-outline-primary w-100">Ação</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title">Card 2</h5>
+            <p class="card-text">Card sem imagem, mas com conteúdo personalizado e responsivo.</p>
+            <button class="btn btn-success w-100">Ver mais</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white bg-dark">
+          <div class="card-body">
+            <h5 class="card-title">Card 3</h5>
+            <p class="card-text">Utilizando cores utilitárias do Bootstrap.</p>
+            <button class="btn btn-outline-light w-100">Detalhes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <h2 class="mb-3">Contato</h2>
+    <form class="row g-3 mb-5">
+      <div class="col-md-6">
+        <label for="nome" class="form-label">Nome</label>
+        <input type="text" class="form-control" id="nome" placeholder="Seu nome" required>
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" class="form-control" id="email" placeholder="seu@email.com" required>
+      </div>
+      <div class="col-12">
+        <label for="mensagem" class="form-label">Mensagem</label>
+        <textarea class="form-control" id="mensagem" rows="4"></textarea>
+      </div>
+      <div class="col-12">
+        <button type="submit" class="btn btn-primary">Enviar</button>
+        <button type="reset" class="btn btn-secondary">Limpar</button>
+      </div>
+    </form>
+
+    <!-- ACCORDION -->
+    <h2 class="mb-3">FAQ</h2>
+    <div class="accordion mb-5" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            O que é Bootstrap?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accor

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>Formulario</title>
+</head>
+<body>
+    
+
+    <!-- Criando form -->
+    <div class="col-4 m-4">
+        <!-- col-4: sistema de grid (grade) do Bootstrap. Define que o elemento ocupa 4 das 12 colunas 
+
+        m-4: Aplica margem externa (margin) de tamanho 4 em todos os lados (topo, baixo, esquerda e direita). -->
+
+
+        <h2>Formulario de Registro</h2>
+
+        <form>
+            <div class="mb-4"> 
+                <!-- mb-4: Aplica margem inferior (margin-bottom) de tamanho 4. -->
+                <label for="email" class="form-label">E-mail:</label>
+                <input type="email" class="form-control" id="email" name="email" aria-describedby="emailHelp" placeholder="Insira seu e-mail">
+                <div id="emailHelp" class="form-text">Não compartilhamos seu endereço de e-mail</div>
+            </div>
+
+            <div class="mb-4"> 
+                <label for="password" class="form-label">Senha:</label>
+                <input type="password" class="form-control" id="password" name="password" placeholder="Digite seu e-mail">
+            </div>
+
+            <!-- o input não permite colocar html dentro dele, como por exemplo um icone. então troca-se pelo button
+            <input type="submit" class="btn btn-primary" value="Cadastrar"> -->
+            <button type="submit" class="btn btn-primary">Cadastrar</button>
+
+        </form>
+
+    </div>
+
+    <!-- Form desabilitado -->
+    <div class="col-4 m-4">
+        <h2>Formulário desabilitado</h2>
+        <form>
+            <!-- tem que garantir que o formulario tenha conexão com o backend tambem, por isso o uso do disabled -->
+            <fieldset disabled="disabled">
+                <div class="mb-4">
+                    <label for="email" class="form-label">E-mail:</label>
+                    <input type="email" class="form-control" id="email" aria-describedby="emailHelp" placeholder="Insira seu e-mail" disabled>
+                    <div id="emailHelp" class="form-text">Não compartilhamos o seu endereço de e-mail.</div>
+                </div>
+                <div class="mb-4">
+                    <label for="password" class="form-label">Senha:</label>
+                    <input type="password" class="form-control" id="password" placeholder="Insira sua senha">
+                </div>
+                <button type="submit" class="btn btn-primary">Cadastrar</button>
+            </fieldset>
+        </form>
+    </div>
+
+    <!-- Form Control -->
+    <div class="m-4">
+        <h2>Crie seu post</h2>
+        <form>
+            <div class="col-4 mb-4">
+                <label for="title" class="form-label">Título do Post:</label>
+                <input type="text" class="form-control" id="title" name="title" placeholder="Insira o título">
+            </div>
+            <div class="col-4 mb-4">
+                <label for="content" class="form-label">Conteúdo:</label>
+                <textarea name="content" id="content" rows="5" class="form-control"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Publicar</button>
+        </form>
+    </div>
+
+    <div class="m-4">
+        <h2>Testes form control</h2>
+        <form>
+            <div class="col-4 mb-4">
+                <label for="x" class="form-label">Título do Post:</label>
+                <input type="text" class="form-control form-control-sm" id="x" name="x" placeholder="Insira o título">
+            </div>
+            <div class="col-4 mb-4">
+                <label for="y" class="form-label">Título do Post:</label>
+                <input type="text" class="form-control" id="y" name="y" placeholder="Insira o título">
+            </div>
+            <div class="col-4 mb-4">
+                <label for="z" class="form-label">Título do Post:</label>
+                <input type="text" class="form-control form-control-lg" id="z" name="z" placeholder="Insira o título">
+            </div>
+        </form>
+    </div>
+
+
+    <!-- Read Only -->
+    <div class="col-4 m-4">
+        <h2>Formulario de Read Only</h2>
+        <form>
+            <div class="mb-4"> 
+                <label for="email" class="form-label">E-mail:</label>
+                <input type="email" class="form-control" id="email2" name="email2"  placeholder="Insira seu e-mail" readonly value="amanda@email.com">
+            </div>
+
+            <!-- existe uma diferença entre esses dois -->
+            <div class="mb-4"> 
+                <label for="email" class="form-label">E-mail:</label>
+                <input type="email" class="form-control-plaintext" id="email3" name="email3" placeholder="Insira seu e-mail" value="amanda@email.com" readonly>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Cadastrar</button>
+
+        </form>
+    </div>
+
+    <!-- Input de arquivos -->
+    <div class="col-4 m-4">
+        <h2>Teste de input de arquivo</h2>
+        <form>
+            <div class="md-4">
+                <label for="foto" class="form-label">Apenas um arquivo:</label>
+                <input type="file" class="form-control" id="foto">
+            </div>
+            <div class="md-4">
+                <label for="fotos" class="form-label">Multiplos arquivos:</label>
+                <input type="file" class="form-control" id="fotos" multiple>
+            </div>
+            <div class="md-4">
+                <label for="foto2" class="form-label">Input file desabilitado:</label>
+                <input type="file" class="form-control" id="foto2" disabled>
+            </div>
+        </form>
+    </div>
+
+
+    <!-- Outros elementos -->
+    <div class="col-4 m-4">
+        <h2>Outros inputs</h2>
+        <form> 
+            <!-- Data list -->   
+            <div class="mb-4">
+                <label for="cidades" class="form-label">Selecione uma cidade:</label>
+                <input class="form-control" list="datalistOptions" id="cidades" placeholder="Busque a sua cidade...">
+                <datalist id="datalistOptions">
+                    <option value="São Paulo">
+                    <option value="Rio de Janeiro">
+                    <option value="Florianópolis">
+                    <option value="Porto Alegre">
+                    <option value="Goiânia">
+                </datalist>
+            </div>
+
+            <!-- cor -->
+            <div class="md-4">
+                <label for="cor" class="form-label">Selecione a cor:</label>
+                <input type="color" class="form-control form-control-color" id="dor" value="#000" title="Escolha uma cor">
+            </div>
+
+            <br>
+            <!-- Selects -->
+            <div class="mb-4">
+                <label for="opcoes">Selecione a sua opção (1): </label>
+                <select class="form-select" name="opcoes" id="opcoes">
+                    <option selected>Selecione uma opção...</option>
+                    <option value="1">Primeira</option>
+                    <option value="2">Segunda</option>
+                    <option value="3">Terceira</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label for="opcoes" class="form-label">Selecione a sua opção (2): </label>
+                <select class="form-select" multiple>
+                    <option value="1">Maçã</option>
+                    <option value="2">Banana</option>
+                    <option value="3">Laranja</option>
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label for="opcoes">Selecione a sua opção (1): </label>
+                <select class="form-select" name="opcoes2" id="opcoes2" disabled>
+                    <option selected>Selecione uma opção...</option>
+                    <option value="1">Primeira</option>
+                    <option value="2">Segunda</option>
+                    <option value="3">Terceira</option>
+                </select>
+            </div>
+
+            <!-- Checkbox e radio -->
+            <!-- importante isso daqui -->
+            <div class="mb-4">
+                <h2>Marque as opções</h2>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="privacidade">
+                    <label class="form-check-label" for="privacidade">
+                        Aceitar termos de privacidade
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox"  id="emails" checked>
+                    <label class="form-check-label" for="emails">
+                        Quer receber os e-mails de propaganda?
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox"  id="desabilitado" disabled>
+                    <label class="form-check-label" for="desabilitado">
+                        Essa você não vai marcar
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox"  id="desabilitado" disabled checked>
+                    <label class="form-check-label" for="desabilitado">
+                        Essa você não pode desmarcar 
+                    </label>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <!--radio-->
+                <h2>Qual você quer?</h2>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="meu_radio" id="a" value="a" checked>
+                    <label class="form-check-label" for="a">
+                        Radio checado
+                    </label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="meu_radio" id="b" value="b">
+                    <label class="form-check-label" for="b">
+                        Radio para marcar
+                    </label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="meu_radio" id="c" value="c" disabled>
+                    <label class="form-check-label" for="c">
+                        Radio desabilitado
+                    </label>
+                </div>
+            </div>
+
+            <!-- Switch -->
+            <div class="mb-4">
+                <h2>Escolha suas configurações:</h2>
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="flex-switch">
+                    <label class="form-check-label" for="flex-switch">Você quer ativar isto?</label>
+                </div>
+                <div class="form-check form-switch">
+                    <input class="form-check-input" type="checkbox" id="flex-switch-disabled" disabled>
+                    <label class="form-check-label" for="flex-switch-disabled">Switch desabilitado</label>
+                </div>
+            </div>
+            
+            <!-- range -->
+            <!-- não é muito utilizado -->
+            <div class="mb-4">
+                <h2>Por favor responda:</h2>
+                <label for="probabilidade" class="form-label">Qual o a probabilidade de você indicar este site para alguem</label>
+                <input type="range" class="form-range" min="0" max="5" id="probabilidade">
+            </div>
+
+            <div class="mb-4">
+                <h2>Por favor responda:</h2>
+                <label for="probabilidade" class="form-label">Qual o a probabilidade de você indicar este site para alguem</label>
+                <input type="range" class="form-range" min="0" max="5" id="probabilidade" disabled>
+            </div>
+
+            <!-- input groups -->
+            <div class="input-group mb-4">
+                <span class="input-group-text" id="basic-addon1">@</span>
+                <input type="text" class="form-control" placeholder="Digite seu e-mail" >
+            </div>
+
+            <div class="input-group mb-4">
+                <span class="input-group-text" id="basic-addon1">@</span>
+                <input type="text" class="form-control" placeholder="Digite o nome do canal" >
+            </div>
+
+            <p>Quando você quer depositar (sem centavos):</p>
+            <div class="input-group mb-3">        
+                <span class="input-group-text">R$</span>
+                <input type="text" class="form-control" placeholder="Valor">
+                <span class="input-group-text">.00</span>
+            </div>
+
+            <!-- label flutuante -->
+             <!--muito massa isso aqui-->
+            <h2>faça o login para continuar:</h2>
+            <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="email" placeholder="Insira o seu E-mail">
+                <label for="email">Insira o seu e-mail</label>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="password" placeholder="Digite a sua senha">
+                <label for="password">Digite a sua senha:</label>
+            </div>
+            <input type="submit" class="btn btn-primary" value="Entrar">
+
+        </form> 
+    </div>
+
+    <!-- Layout com Forms -->
+    <div class="container col-6 mb-4">
+        <h2>Cadastre-se preenchendo o formulário:</h2>
+        <form class="row g-3">
+            <div class="col-md-6">
+                <label for="email" class="form-label">Email:</label>
+                <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail">
+            </div>
+
+            <div class="col-md-6">
+                <label for="password" class="form-label">Senha:</label>
+                <input type="password" class="form-control" id="password" placeholder="Digite sua senha">
+            </div>
+
+            <div class="col-md-4">
+                <label for="cep" class="form-label">CEP:</label>
+                <input type="text" class="form-control" id="cep" placeholder="Digite seu CEP">
+            </div>
+
+            <div class="col-10">
+                <label for="rua" class="form-label">Rua:</label>
+                <input type="text" class="form-control" id="rua" placeholder="Digite sua rua">
+            </div>
+
+            <div class="col-2">
+                <label for="numero" class="form-label">Número:</label>
+                <input type="text" class="form-control" id="numero" placeholder="Nº">
+            </div>
+
+            <div class="col-md-4">
+                <label for="bairro" class="form-label">Bairro:</label>
+                <input type="text" class="form-control" id="bairro">
+            </div>
+
+            <div class="col-md-4">
+                <label for="cidade" class="form-label">Cidade:</label>
+                <input type="text" class="form-control" id="cidade">
+            </div>
+
+            <div class="col-md-4">
+                <label for="estado" class="form-label">Estado:</label>
+                <select id="estado" class="form-select">
+                    <option selected>Escolha</option>
+                    <option>AC</option>
+                        <option>AL</option>
+                        <option>AP</option>
+                        <option>AM</option>
+                        <option>BA</option>
+                        <option>CE</option>
+                        <option>DF</option>
+                        <option>ES</option>
+                        <option>GO</option>
+                        <option>MA</option>
+                        <option>MT</option>
+                        <option>MS</option>
+                        <option>MG</option>
+                        <option>PA</option>
+                        <option>PB</option>
+                        <option>PR</option>
+                        <option>PE</option>
+                        <option>PI</option>
+                        <option>RJ</option>
+                        <option>RN</option>
+                        <option>RS</option>
+                        <option>RO</option>
+                        <option>RR</option>
+                        <option>SC</option>
+                        <option>SP</option>
+                        <option>SE</option>
+                        <option>TO</option>
+                </select>
+            </div>
+
+            <div class="col-12">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="newsletter">
+                    <label class="form-check-label" for="newsletter">
+                    Receber newsletter?
+                    </label>
+                </div>
+            </div>
+            
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+
+
+</body>
+</html>

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componentes</title>
+
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous" defer></script>
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+    
+    <!-- Accordion -->
+    <div class="col-4 m-4">
+        <h2>Accordion</h2>
+        <div class="accordion" id="accordion">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button 
+                        class="accordion-button" 
+                        type="button" 
+                        data-bs-toggle="collapse" 
+                        data-bs-target="#collapseOne" 
+                        aria-expanded="true"
+                        aria-controls="collapseOne">
+                        Item 1
+                    </button>
+                </h2>
+                <div 
+                class="accordion-collapse collapse show" 
+                id="collapseOne" 
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordion">
+                    <div class="accordion-body">
+                        <p>Este é o item 1 e sua descrição</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button 
+                        class="accordion-button" 
+                        type="button" 
+                        data-bs-toggle="collapse" 
+                        data-bs-target="#collapseTwo" 
+                        aria-expanded="true"
+                        aria-controls="collapseTwo">
+                        Item 2
+                    </button>
+                </h2>
+                <div 
+                class="accordion-collapse collapse" 
+                id="collapseTwo" 
+                aria-labelledby="headingTwo"
+                data-bs-parent="#accordion">
+                    <div class="accordion-body">
+                        <p>Este é o item 2 e sua descrição</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button 
+                        class="accordion-button" 
+                        type="button" 
+                        data-bs-toggle="collapse" 
+                        data-bs-target="#collapseThree" 
+                        aria-expanded="true"
+                        aria-controls="collapseThree">
+                        Item 3
+                    </button>
+                </h2>
+                <div 
+                class="accordion-collapse collapse" 
+                id="collapseThree" 
+                aria-labelledby="headingThree"
+                data-bs-parent="#accordion">
+                    <div class="accordion-body">
+                        <p>Este é o item 3 e sua descrição</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Alertas -->
+    <div class="col-6 m-4">
+        <div class="alert alert-primary" role="alert">
+            Esta mensagem é comum nos sistemas!
+        </div>
+        <div class="alert alert-success" role="alert">
+            Usuário cadastrado com sucesso!
+        </div>
+        <div class="alert alert-danger" role="alert">
+            Nao foi possivel fazer login!
+        </div>
+
+        <!-- com link -->
+        <div class="alert alert-warning" role="alert">
+            Não encontramos o seu pedido, faça um solicitação <a href="#" class="alert-link">clicando aqui</a>. Responderemos o quanto antes.
+        </div>
+
+        <!-- com mais conteúdo -->
+        <div class="alert alert-success" role="alert">
+            <h4 class="alert-heading">Pedido realizado!</h4>
+            <p>Recebemos o seu pedido, e já estamos preparando para o envio</p>
+            <hr>
+            <p class="mb-0">
+                Caso você precise de mais alguma informação, entre em contato <a href="" class="alert-link">clicando aqui</a>
+                .
+            </p>
+        </div>
+
+        <!-- Com ícone de fechar -->
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>Ops!</strong> 
+            Acontecceu algo errado no sistemas
+            <button 
+                type="button" 
+                class="btn-close" 
+                data-bs-dismiss="alert" 
+                aria-label="close">
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Badge -->
+    <div class="col-6 m-4">
+        <h1>
+            Cadeira Gamer X400
+            <span class="badge bg-secondary">New</span>
+        </h1>
+        <h1>
+            Cadeira Gamer X400
+            <span class="badge bg-primary">New</span>
+        </h1>
+        <h1>
+            Fone de ouvido XY710
+            <span class="badge bg-danger">10% off</span>
+        </h1>
+
+        <button type="button" class="btn btn-dark">
+            <!-- como se fosse a notificação de mensagens pendentes -->
+            Mensagens 
+            <span class="badge bg-info">4</span>
+        </button>
+
+    </div>
+
+    <br>
+    <br>
+    
+    <!-- Breadcrumb -->
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">Catálogo</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Página de Produto</li>
+            </ol>
+        </nav>
+        <h2>Pagina de Produto</h2>
+        <p>Descrição do Produto</p>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Buttons -->
+    <div class="container">
+        <div class="mb-4">
+            <button class="btn btn-primary">Botão</button>
+            <button class="btn btn-success">Botão</button>
+            <button class="btn btn-info">Botão</button>
+            <button class="btn btn-outline-success">Botão</button>
+            <button class="btn btn-outline-primary">Botão</button>
+        </div>
+
+        <div class="mb-4">
+            <a href="#" class="btn btn-danger">Deletar</a>
+        </div>
+        
+        <div class="col-3 mb-4">
+            <div class="d-grid m-4">
+                <button class="btn btn-primary">Botão de bloco</button>
+            </div>
+        </div>
+
+        <button class="btn btn-warning" disabled>Desabilitador</button>
+
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Button Group -->
+    <div class="container mb-4">
+        <h2>Configure a seção: </h2>
+        <div class="btn-group" role="group" arial-label="Exemplo">
+            <button class="btn btn-success" type="button">Diminuir</button>
+            <button class="btn btn-success" type="button">Confirmar</button>
+            <button class="btn btn-success" type="button">Aumentar</button>
+        </div>
+
+        <div class="btn-group" role="group" arial-label="Exemplo">
+            <button class="btn btn-outline-secondary" type="button">1</button>
+            <button class="btn btn-outline-secondary" type="button">2</button>
+            <button class="btn btn-outline-secondary" type="button">3</button>
+            <button class="btn btn-outline-secondary" type="button">4</button>
+        </div>
+
+        <h2>Vertical</h2>
+        <div class="btn-group-vertical" role="group" aria-label="Exemplo 3">
+            <button class="btn btn-warning" role="button">Opção 1</button>
+            <button class="btn btn-warning" role="button">Opção 2</button>
+            <button class="btn btn-warning" role="button">Opção 3</button>
+        </div>
+
+    </div>
+    
+    <br>
+    <br>
+
+    <!-- Card -->
+    <div class="container mb-4">
+
+        <div class="card mb-4">
+            <!-- foi usada outra imagem, ja que a primeira estava fora do ar -->
+            <img src="https://picsum.photos/300" class="card-img-top" alt="Imagem aleatória">
+            <div class="card-body">
+              <p class="card-text">Esta é a descrição do produto.</p>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <img 
+                src="https://picsum.photos/300" 
+                class="card-img-top" 
+                alt="card-img-top">
+            <div class="card-body">
+                <h5 class="card-title">Título do Card</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Um subtítulo</h6>
+                <p class="card-text">Esta é a descrição do produto.</p>
+                <a href="#" class="btn btn-primary">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Título do Card</h5>
+                <h6 class="card-subtitle mb-2 text-muted">Um subtítulo</h6>
+                <p class="card-text">Esta é a descrição do produto.</p>
+                <a href="#" class="card-link">Comprar</a>
+                <a href="#" class="card-link">Cancelar</a>
+            </div>
+        </div>
+
+        <div class="card text-center" id="card-banner">
+            <div class="card-header">
+                Card Banner
+            </div>
+            <div class="card-body">
+                <h5 class="card-title">Um título legal</h5>
+                <p class="card-text">Esta é a descrição desde banner, vamos colocar uma grande descrição aqui.</p>
+                <a href="#" class="btn btn-success">Acessar Oferta</a>
+            </div>
+
+            <div class="card-footer text-muted">
+                Falta 2 dias
+            </div>
+        </div>
+
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Slider -->
+    <div class="container mb-4">
+        <div class="col-8">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Slides -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://picsum.photos/800/300?random=1" class="d-block w-100" alt="Descrição 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/800/300?random=2" class="d-block w-100" alt="Descrição 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/800/300?random=3" class="d-block w-100" alt="Descrição 3">
+                    </div>
+                </div>
+
+                <!-- Controles -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Slider com texto -->
+    <div class="container mb-4">
+        <div class="col-8">
+            <div id="carouselExampleIndicators2" class="carousel slide" data-bs-ride="carousel">
+
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+
+                <!-- Slides -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://picsum.photos/800/300?random=1" class="d-block w-100" alt="Descrição 1">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Primeiro slide</h5>
+                            <p>Alguma descrição</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/800/300?random=2" class="d-block w-100" alt="Descrição 2">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Segundo slide</h5>
+                            <p>Alguma descrição</p>
+                        </div>
+                    </div>
+                    <!-- foi colocado uma cor, pois nao estava visivel ao usuario, estrutura feita -->
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/800/300?random=2" class="d-block w-100" alt="Descrição 3">
+                        <div class="carousel-caption d-none d-md-block" style="background-color: rgba(0,0,0,0.5); border: 1px solid red;">
+                            <h5 style="color: white;">Terceiro slide</h5>
+                            <p style="color: white;">Alguma descrição</p>
+                            <!-- ao ser executado, na terceira imagem, o codigo consegue estilizar o que esta escrito, o que nao foi mostrado nas outras img -->
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Controles -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators2" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Close button -->
+    <!-- Isso aqui é bom de se usar -->
+    <div class="container mb-4">
+        <p>
+            Clique para fechar 
+            <button class="btn-close" type="button" aria-label="Close"></button>
+        </p>
+        <!-- Melhor ainda -->
+        <a href="#" class="btn btn-danger">
+            Fechar
+            <button class="btn-close" type="button" aria-label="Close"></button>
+        </a>
+
+        <!-- Versão desabilitada -->
+        <p>
+            Clique para fechar 
+            <button 
+                class="btn-close" 
+                type="button" 
+                aria-label="Close"
+                disabled>
+            </button>
+        </p>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Collapse -->
+    <div class="container mb-4">
+        <!-- bom esse tambem -->
+        <!-- lembra o accordion, porem é para itens mais unitario e discreto -->
+        <button 
+            class="btn btn-primary" 
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapse"
+            aria-expanded="false"
+            aria-controls="collapse">
+            Clique para exibir/esconder
+        </button>
+        <div class="collapse" id="collapse">
+            <!-- da para colocar mais de um desse collapse -->
+            <div class="col-12 mt-4">
+                Este é o texto que pode ser exibido ou não, dependendo do clique no botão.
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Dropdown -->
+    <div class="container mb-4">
+        <div class="dropdown mb-4">
+            <a 
+                href="#" 
+                class="btn btn-secondary dropdown-toggle" 
+                role="button" 
+                id="dropdown" 
+                data-bs-toggle="dropdown" 
+                aria-expanded="false">
+                    Clique aqui
+            </a>
+
+            <ul class="dropdown-menu" aria-labelledby="dropdown">
+                <li><a href="#" class="dropdown-item">Link 1</a></li>
+                <li><a href="#" class="dropdown-item">Link 2</a></li>
+                <li><a href="#" class="dropdown-item">Link 3</a></li>
+                <li><a href="#" class="dropdown-item">Link 4</a></li>
+            </ul>
+        </div>
+
+        <!-- A direita -->
+        <div class="dropdown mb-4 dropend">
+            <a 
+                href="#" 
+                class="btn btn-secondary dropdown-toggle" 
+                role="button" 
+                id="dropdown-direita" 
+                data-bs-toggle="dropdown" 
+                aria-expanded="false">
+                    Clique aqui
+            </a>
+            <!-- na classe é possivel altera o botão, para success, primary, etc -->
+
+            <ul class="dropdown-menu" aria-labelledby="dropdown-direita">
+                <li><a href="#" class="dropdown-item">Link 1</a></li>
+                <li><a href="#" class="dropdown-item">Link 2</a></li>
+                <li><a href="#" class="dropdown-item">Link 3</a></li>
+                <li><a href="#" class="dropdown-item">Link 4</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <br>
+    <br>
+
+    <!-- Modal -->
+    <div class="container mb-4">
+        <button 
+            class="btn btn-info" 
+            type="button" 
+            data-bs-toggle="modal" 
+            data-bs-target="#modal">
+                Abrir Modal
+        </button>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- container modal -->
+     <!-- bom viu, colocar alguma mensagem, alerta -->
+    <div 
+        class="modal fade" 
+        id="modal" tabindex="1" 
+        aria-labelledby="modalLabel"
+        aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <!-- esse seria o título, ou cabeçalho -->
+                        <h5 class="modal-title" id="modalLabel">Este é o título</h5>
+                        <button 
+                            class="btn-close" 
+                            type="button" 
+                            data-bs-dismiss="modal" 
+                            aria-label="Close">
+                        </button>
+                    </div>
+
+                    <div class="modal-body">
+                        <p>Aqui você pode colocar qualquer coisa?</p>
+                        <p>Ta bom?</p>
+                    </div>
+
+                    <div class="modal-footer">
+                        <!--maneira de fechar-->
+                        <button 
+                            class="btn btn-secondary"  
+                            type="button" 
+                            data-bs-dismiss="modal">
+                                Fechar
+                        </button>
+                        <!--maneira de salvar-->
+                        <button 
+                            class="btn btn-success"  
+                            type="button" 
+                            data-bs-dismiss="modal">
+                                Salvar
+                        </button>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+    <br>
+    <br>
+
+    <!-- -->
+
+</body>
+</html>
